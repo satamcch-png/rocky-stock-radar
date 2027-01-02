@@ -1,0 +1,46 @@
+
+:root{--ink:#f3e9da;--muted:#b9a68f;--paper:#1d1814;--card:#2a231d;--line:#3d332a;--teal:#0f6b63;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;font-family:"IBM Plex Sans Thai",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65}
+a{color:#5fc4b8}
+.wrap{max-width:980px;margin:0 auto;padding:20px 16px 60px}
+header.hero{display:flex;gap:16px;align-items:center;margin:8px 0 18px}
+header.hero img{width:84px;height:84px;object-fit:contain;border-radius:50%;background:#0f6b63;flex:none}
+h1{font-size:1.6rem;margin:0;line-height:1.3}h2{font-size:1.25rem;margin:30px 0 10px}
+.sub{color:var(--muted);margin:4px 0 0;font-size:.98rem}
+.links a{display:inline-block;margin:8px 8px 0 0;padding:6px 14px;border-radius:999px;border:1px solid var(--line);text-decoration:none;background:var(--card)}
+.links a.main{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:600}
+.shows{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:10px}
+.show{font:inherit;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;cursor:pointer;color:inherit;border-left:5px solid var(--c)}
+.show b{display:block;font-size:1rem}.show span{display:block;font-size:.85rem;color:var(--muted)}
+.show[aria-pressed=true]{outline:3px solid var(--c)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 6px}
+.tabs button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 14px;border-radius:999px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:12px;margin-top:12px}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .15s}
+.card:hover{transform:translateY(-3px);border-color:var(--muted)}
+.card[hidden],.empty[hidden]{display:none}
+.empty{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:18px;color:var(--muted);margin-top:12px}
+.show .n{display:inline-block;margin-top:4px;font-size:.78rem;color:var(--ink);opacity:.8}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+.card img{width:100%;aspect-ratio:3/4;object-fit:cover;background:var(--line);display:block}
+.card .body{padding:10px 12px 14px}
+.badge{display:inline-block;font-size:.76rem;color:#fff;padding:2px 10px;border-radius:999px;margin-right:6px}
+.date{color:var(--muted);font-size:.82rem}
+.card h3{margin:6px 0 0;font-size:.98rem;line-height:1.45}
+.ep-top{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:20px;align-items:start}
+.ep-top img{width:100%;border-radius:16px;border:1px solid var(--line)}
+@media (max-width:640px){.ep-top{grid-template-columns:1fr}.ep-top img{max-width:260px}}
+.scene{border-left:3px solid var(--line);padding:4px 0 4px 14px;margin:14px 0}
+.lead{font-size:1.08rem;margin:18px 0}
+article h2{margin-top:26px}article p{margin:8px 0}
+.keys{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--teal);border-radius:14px;padding:12px 18px;margin:18px 0}
+.keys h2{margin:4px 0 6px;font-size:1.05rem}.keys ul{margin:0;padding-left:20px}.keys li{margin:4px 0}
+details.script{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 16px}
+details.script summary{cursor:pointer;font-weight:600}
+.scene .tag{font-weight:600}
+ol.src{padding-left:20px;font-size:.92rem}ol.src li{margin:4px 0}
+.stat{display:flex;gap:10px;flex-wrap:wrap}.stat div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 16px}
+.stat b{display:block;font-size:1.6rem;color:var(--teal)}
+table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+.disc{margin-top:36px;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
